@@ -1,0 +1,7 @@
+region              = "us-east-1"
+identity_account_id = "111111111111"
+identity_role_name  = "engineer"
+external_id         = "REPLACE_ME_WITH_SHARED_SECRET"
+allowed_source_cidrs = ["203.0.113.0/24"]
+project_tag         = "portfolio"
+app_bucket          = "my-app-readonly-bucket"
